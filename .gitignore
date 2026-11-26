@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.super-agent/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.DS_Store
+coverage/

@@ -1,0 +1,41 @@
+{
+  "name": "super-agent",
+  "version": "0.1.0",
+  "description": "Standalone TypeScript implementation of DeepSeek's Super-agent architecture: two-layer Router/Worker runtime, event-driven domain core, async background tools, transactional SQLite Store/Effects/Outbox, external Watchdog, and Human-in-the-Loop Web Panel.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "super-agent": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts serve",
+    "demo": "tsx src/cli.ts demo",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test && npm run build",
+    "start": "node dist/cli.js serve"
+  },
+  "keywords": [
+    "ai-agent",
+    "super-agent",
+    "deepseek",
+    "router-worker",
+    "event-driven",
+    "autonomous-agent",
+    "watchdog",
+    "async-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
